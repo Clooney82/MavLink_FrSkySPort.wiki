@@ -9,10 +9,10 @@ It's based on the official 1.3 version.
 Currently we only support **Teensy 3.0, 3.1, 3.2, LC** hardware.
 
 ##Currently available branches
-[s-v-l-v-rc](../tree/s-c-l-v-rc) - only compatible with openTX 2.0.x
+[s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Supports both Copter and Plane versions of AP.
+
+[s-v-l-v-rc](../tree/s-c-l-v-rc) - older openTX 2.0.x version (not tested with AP versions >3.21) Supports Copter version of AP only.
 
 [led-control](../tree/led-control) - same as s-v-l-v-rc but with an led-control AddOn
 
-[s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - new version for openTX 2.1.x
-
-[s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) - Development Tree
+[s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) - Development Tree (no support available)
