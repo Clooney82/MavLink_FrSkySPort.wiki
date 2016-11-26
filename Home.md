@@ -23,7 +23,6 @@ This particular fork was started when a few developers who each had their own fo
 * This is the legacy version supporting OpenTx 2.0.x
 * Supports Copter version of Ardupilot only (not tested with AP versions >3.21)
 * The telemetry screen provided in this branch looks like this:
-
   ![](https://raw.githubusercontent.com/Clooney82/MavLink_FrSkySPort/s-c-l-v-rc-opentx2.1/images/Telemetryscreen%2001.jpg)
 
 [led-control](../tree/led-control) - 
