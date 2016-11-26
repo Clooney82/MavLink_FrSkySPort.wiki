@@ -13,18 +13,21 @@ The project found its way onto github (based on the original 1.3 version of the 
 This particular fork was started when a few developers who each had their own fork running independently, decided to come together to consolidate their efforts, and it is a testament to what can be achieved when we work together rather than apart. We are always interested in hearing from new developers who might be interested in getting involved in the project, so please don't be shy.
 
 ##Currently available branches
-[s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). 
-
-* Supports both Copter and Plane versions of Ardupolot. 
+[s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - 
+* Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported).
+* Supports both Copter and Plane versions of Ardupilot (not tested with versions <3.21).
+* Works with both APM and Pixhawk based flight controllers. 
 * This branch provides two telemetry screens and several mixer scripts for configuration.
 
-[s-v-l-v-rc](../tree/s-c-l-v-rc) - older openTX 2.0.x version (not tested with AP versions >3.21)
-
-* Supports Copter version of Ardupilot only.
+[s-v-l-v-rc](../tree/s-c-l-v-rc) -
+* This is the legacy version supporting OpenTx 2.0.x
+* Supports Copter version of Ardupilot only (not tested with AP versions >3.21)
 * The telemetry screen provided in this branch looks like this:
 
   ![](https://raw.githubusercontent.com/Clooney82/MavLink_FrSkySPort/s-c-l-v-rc-opentx2.1/images/Telemetryscreen%2001.jpg)
 
-[led-control](../tree/led-control) - same as s-v-l-v-rc but with an led-control AddOn
+[led-control](../tree/led-control) - 
+* same as s-v-l-v-rc but with an led-control AddOn
 
-[s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) - Development Tree (no support available, and several commits behind the main 2.1 version)
+[s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) -
+* Development Tree (no support available, and several commits behind the main 2.1 version)
