@@ -1,7 +1,7 @@
 #Welcome to the MavLink FrSky S.Port Converter Wiki
 
 ##Introduction
-This project, put simply allows the telemetry information provided by an Ardupolot flight controller to be displayed on the screen of a FrSky Taranis radio transmitter, producing a screen which looks like this:
+This project, put simply allows the telemetry information provided by an Ardupilot flight controller to be displayed on the screen of a FrSky Taranis radio transmitter, producing a screen which looks like this:
 
 ![](https://raw.githubusercontent.com/Clooney82/MavLink_FrSkySPort/s-c-l-v-rc-opentx2.1/images/main_screen1.jpg)
 
