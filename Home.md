@@ -14,7 +14,7 @@ This particular fork was started when a few developers who each had their own fo
 
 ##Currently available branches
 [s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - 
-* Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported).
+* Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Recent changes to the LUA pages to make this OpenTx 2.2-rc8 compatible also.
 * Supports both Copter and Plane versions of Ardupilot (not tested with versions <3.21).
 * Works with both APM and Pixhawk based flight controllers. 
 * This branch provides two telemetry screens and several mixer scripts for configuration.
