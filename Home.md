@@ -30,3 +30,5 @@ This particular fork was started when a few developers who each had their own fo
 
 [s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) -
 * Development Tree (no support available, and several commits behind the main 2.1 version)
+
+Please note that v2.0 (and newer) of this project can be found in the new repo here: https://github.com/athertop/MavLink_FrSkySPort 
