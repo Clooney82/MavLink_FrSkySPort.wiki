@@ -14,7 +14,7 @@ This particular fork was started when a few developers who each had their own fo
 
 ##Currently available branches
 [s-c-l-v-rc-opentx2.1](../tree/s-c-l-v-rc-opentx2.1) - 
-* Current version for openTX 2.1.7 or newer (earlier 2.1 versions not supported). Recent changes to the LUA pages to make this OpenTx 2.2-rc8 compatible also.
+* Current version for openTX 2.1.7 to 2.1.9 (earlier 2.1 versions not supported).
 * Supports both Copter and Plane versions of Ardupilot (not tested with versions <3.21).
 * Works with both APM and Pixhawk based flight controllers. 
 * This branch provides two telemetry screens and several mixer scripts for configuration.
@@ -31,4 +31,4 @@ This particular fork was started when a few developers who each had their own fo
 [s-c-l-v-rc-opentx2.1-next](../tree/s-c-l-v-rc-opentx2.1-next) -
 * Development Tree (no support available, and several commits behind the main 2.1 version)
 
-Please note that v2.0 (and newer) of this project can be found in the new repo here: https://github.com/athertop/MavLink_FrSkySPort 
+Please note that v2.0 (and newer) of this project code, which supports both OpenTx v 2.1.9 and the newer v2.2 can be found in the new repo here: https://github.com/athertop/MavLink_FrSkySPort 
